@@ -21,4 +21,4 @@ A simple Python project to track sports match scores.
 python main.py
 
 ## Author
-Your Name
+player 
